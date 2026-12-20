@@ -3,7 +3,7 @@
 ───────────────────────────────────────────────────── */
 
 /* ── TYPING ANIMATION ─────────────────────────────── */
-const roles   = ['Generative AI Engineer', 'Web Developer', 'LLM Enthusiast', 'Final Year CSE Student'];
+const roles   = ['Software Developer', 'Full-Stack Developer', 'Generative AI Developer', 'Web Developer', 'Final Year CSE Student'];
 const roleEl  = document.getElementById('role-text');
 let   roleIdx = 0, charIdx = 0, deleting = false;
 
